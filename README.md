@@ -19,3 +19,23 @@ Saída esperada:
 ```text
 Hello, world!
 ```
+
+## Como executar com Docker
+
+Construa a imagem:
+
+```bash
+docker build -t rust-vibecode .
+```
+
+Execute o container:
+
+```bash
+docker run --rm rust-vibecode
+```
+
+Saída esperada:
+
+```text
+Hello, world!
+```
